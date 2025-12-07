@@ -1,0 +1,23 @@
+1;Lamine Yamal;18;España;EXTREMO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\lamine-yamal-nasraoui-ebana.png;10;43;26;26;1
+2;Ter Stegen;33;Alemania;PORTERO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\marc-andre-ter-stegen.png;1;0;0;0;0
+3;Joan Garcia;24;España;PORTERO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\joan-garcia-pons.png;13;0;0;0;0
+4;Wojcieh Szczeny;35;Polonia;PORTERO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\wojciech-szczesny.png;25;0;0;0;0
+6;Pau Cubarsí;18;España;CENTRAL;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\pau-cubarsi-paredes.png;5;0;4;12;0
+7;Alejandro Balde;22;España;LATERAL IZQUIERDO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\alejandro-balde-martinez.png;3;0;12;36;0
+8;Andreas Christensen;29;Dinamarca;CENTRAL;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\andreas-christensen.png;15;0;0;0;0
+9;Gerard Martin;23;España;LATERAL IZQUIERDO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\gerard-martin-langreo.png;18;0;0;0;0
+10;Jules Kounde;27;Francia;LATERAL DERECHO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\jules-kounde.png;23;0;9;24;0
+11;Eric Garcia;24;España;CENTRAL;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\eric-garcia.png;24;0;0;0;0
+12;Jofre Torrents;18;España;LATERAL DERECHO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\jofre-torrents-salvat.png;26;0;0;0;0
+13;Pablo Gavi;21;España;MEDIOCENTRO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\pablo-martin-paez-gaviria.png;6;0;24;32;0
+14;Fermin Lopez;22;España;INTERIOR;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\fermin-lopez-marin.png;16;24;12;36;1
+15;Marc Casado;22;España;MEDIOCENTRO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\marc-casado-torras-1.png;17;0;0;0;0
+16;Dani Olmo;27;España;INTERIOR;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\dani-olmo.png;20;20;15;27;1
+17;Frenkie De Jong;28;Holanda;MEDIOCENTRO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\frenkie-de-jong.png;21;6;0;0;0
+18;Marc Bernal;18;España;MEDIOCENTRO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\marc-bernal-casas.png;22;0;0;0;0
+19;Pedri Gonzalez;23;España;MEDIOCENTRO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\pedri.png;8;0;36;52;0
+20;Robert Lewandowski;37;Polonia;DELANTERO CENTRO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\robert-lewandowski-1.png;9;67;40;64;1
+21;Raphinha;28;Brasil;EXTREMO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\raphinha.png;11;65;32;60;2
+22;Marcus Rashford;28;Inglaterra;EXTREMO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\marcus-rashford.png;14;24;36;48;0
+23;Roony Bardghji;20;Suecia;EXTREMO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\roony-bardghji.png;28;0;9;12;0
+24;Ferran Torres;25;España;DELANTERO CENTRO;C:\Users\USUARIO\Documents\NetBeansProjects\Proyecto3_EDD\Fotos\ferran-torres-garcia.png;7;22;16;44;0
